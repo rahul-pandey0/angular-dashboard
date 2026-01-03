@@ -1,0 +1,72 @@
+[
+	{
+		"code": "1004",
+		"name": "KWEKWE",
+		"id": 4
+	},
+	{
+		"code": "1005",
+		"name": "MASVINGO",
+		"id": 5
+	},
+	{
+		"code": "1006",
+		"name": "ZB LIFE TOWER",
+		"id": 6
+	},
+	{
+		"code": "1007",
+		"name": "CHITUNGWIZA",
+		"id": 7
+	},
+	{
+		"code": "1008",
+		"name": "GOKWE",
+		"id": 8
+	},
+	{
+		"code": "1011",
+		"name": "MARONDERA",
+		"id": 11
+	},
+	{
+		"code": "1013",
+		"name": "CHINHOYI",
+		"id": 13
+	},
+	{
+		"code": "1014",
+		"name": "BORROWDALE",
+		"id": 14
+	},
+	{
+		"code": "1009",
+		"name": "KOPJE",
+		"id": 9
+	},
+	{
+		"code": "1002",
+		"name": "HQ",
+		"id": 2
+	},
+	{
+		"code": "1001",
+		"name": "Yambukai HO",
+		"id": 1
+	},
+	{
+		"code": "1003",
+		"name": "GWERU",
+		"id": 3
+	},
+	{
+		"code": "1010",
+		"name": "MUTARE",
+		"id": 10
+	},
+	{
+		"code": "1012",
+		"name": "BULAWAYO",
+		"id": 12
+	}
+]

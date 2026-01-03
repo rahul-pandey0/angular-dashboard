@@ -1,0 +1,19 @@
+{
+  "message": "",
+  "result": [
+    {
+      "customer_category": "Legal Entity",
+      "male": 0,
+      "female": 0,
+      "others": 129,
+      "total": 129
+    },
+    {
+      "customer_category": "Individual",
+      "male": 4205,
+      "female": 2248,
+      "others": 0,
+      "total": 6453
+    }
+  ]
+}

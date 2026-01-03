@@ -1,0 +1,93 @@
+{
+  "message": "",
+  "result": [
+    {
+      "general_ledger_id": 42,
+      "product_class": "Pensioners Loan - Capital",
+      "total_account": 186,
+      "total_current_balance": 78544.79,
+      "total_debit": 29070,
+      "total_repayment": 4424.93,
+      "month_end_closing_balance": 53899.72,
+      "code": "1042004",
+      "branch_id": 0
+    },
+    {
+      "general_ledger_id": 54,
+      "product_class": "Asset Finance Loan - Capital",
+      "total_account": 5,
+      "total_current_balance": 5250.06,
+      "total_debit": 0,
+      "total_repayment": 0,
+      "month_end_closing_balance": 5250.06,
+      "code": "1054008",
+      "branch_id": 0
+    },
+    {
+      "general_ledger_id": 6,
+      "product_class": "Business Loan - Capital",
+      "total_account": 2638,
+      "total_current_balance": 5560904.21,
+      "total_debit": 1172648.36,
+      "total_repayment": 936015.88,
+      "month_end_closing_balance": 5324271.73,
+      "code": "1006001",
+      "branch_id": 0
+    },
+    {
+      "general_ledger_id": 253,
+      "product_class": "Staff Loans",
+      "total_account": 16,
+      "total_current_balance": 24388.53,
+      "total_debit": 13805.18,
+      "total_repayment": 1507.63,
+      "month_end_closing_balance": 12090.98,
+      "code": "1253009",
+      "branch_id": 0
+    },
+    {
+      "general_ledger_id": 78,
+      "product_class": "Zero Rate Loan - Capital",
+      "total_account": 1,
+      "total_current_balance": 510,
+      "total_debit": 0,
+      "total_repayment": 1099,
+      "month_end_closing_balance": 1609,
+      "code": "1078006",
+      "branch_id": 0
+    },
+    {
+      "general_ledger_id": 18,
+      "product_class": "Personal Loan - Capital",
+      "total_account": 110,
+      "total_current_balance": 131568.67,
+      "total_debit": 30914.24,
+      "total_repayment": 27078.84,
+      "month_end_closing_balance": 127733.27,
+      "code": "1018002",
+      "branch_id": 0
+    },
+    {
+      "general_ledger_id": 30,
+      "product_class": "SSB Loan - Capital",
+      "total_account": 1604,
+      "total_current_balance": 437464.82,
+      "total_debit": 68021,
+      "total_repayment": 83634.67,
+      "month_end_closing_balance": 453078.49,
+      "code": "1030003",
+      "branch_id": 0
+    },
+    {
+      "general_ledger_id": 90,
+      "product_class": "Salary Based Loan  - Capital",
+      "total_account": 1122,
+      "total_current_balance": 716376.07,
+      "total_debit": 188343.06,
+      "total_repayment": 148250.78,
+      "month_end_closing_balance": 676283.79,
+      "code": "1090007",
+      "branch_id": 0
+    }
+  ]
+}

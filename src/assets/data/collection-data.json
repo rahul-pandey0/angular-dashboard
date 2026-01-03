@@ -1,0 +1,161 @@
+{
+  "message": "",
+  "result": [
+    {
+      "branch_id": 2,
+      "branch_name": "HQ",
+      "due_this_month": 24651.17,
+      "overdue_this_month": 241886.49,
+      "due_today": 1513.51,
+      "due_this_week": 34124.43,
+      "total_collected_for_month": 38577.66,
+      "not_collected_for_month": 243400,
+      "collection_percent": 156.49,
+      "total_overdue": 243400
+    },
+    {
+      "branch_id": 3,
+      "branch_name": "GWERU",
+      "due_this_month": 18935.24,
+      "overdue_this_month": 159845.08,
+      "due_today": 1912.35,
+      "due_this_week": 27049.1,
+      "total_collected_for_month": 23226.74,
+      "not_collected_for_month": 161757.43,
+      "collection_percent": 122.66,
+      "total_overdue": 161757.43
+    },
+    {
+      "branch_id": 4,
+      "branch_name": "KWEKWE",
+      "due_this_month": 12394.36,
+      "overdue_this_month": 34083.98,
+      "due_today": 1057.72,
+      "due_this_week": 15296.38,
+      "total_collected_for_month": 16041.54,
+      "not_collected_for_month": 35141.7,
+      "collection_percent": 129.43,
+      "total_overdue": 35141.7
+    },
+    {
+      "branch_id": 5,
+      "branch_name": "MASVINGO",
+      "due_this_month": 20192.2,
+      "overdue_this_month": 91310.57,
+      "due_today": 817.48,
+      "due_this_week": 21608.65,
+      "total_collected_for_month": 21194,
+      "not_collected_for_month": 92128.05,
+      "collection_percent": 104.96,
+      "total_overdue": 92128.05
+    },
+    {
+      "branch_id": 6,
+      "branch_name": "ZB LIFE TOWER",
+      "due_this_month": 9917.36,
+      "overdue_this_month": 220617.33,
+      "due_today": 623.99,
+      "due_this_week": 10741.83,
+      "total_collected_for_month": 9958.83,
+      "not_collected_for_month": 221241.32,
+      "collection_percent": 100.42,
+      "total_overdue": 221241.32
+    },
+    {
+      "branch_id": 7,
+      "branch_name": "CHITUNGWIZA",
+      "due_this_month": 11685.71,
+      "overdue_this_month": 102472.47,
+      "due_today": 1023.64,
+      "due_this_week": 16551.22,
+      "total_collected_for_month": 23399.05,
+      "not_collected_for_month": 103496.11,
+      "collection_percent": 200.24,
+      "total_overdue": 103496.11
+    },
+    {
+      "branch_id": 8,
+      "branch_name": "GOKWE",
+      "due_this_month": 14133.07,
+      "overdue_this_month": 209638.58,
+      "due_today": 1916.32,
+      "due_this_week": 14146.21,
+      "total_collected_for_month": 14234.12,
+      "not_collected_for_month": 211554.9,
+      "collection_percent": 100.71,
+      "total_overdue": 211554.9
+    },
+    {
+      "branch_id": 9,
+      "branch_name": "KOPJE",
+      "due_this_month": 11668.55,
+      "overdue_this_month": 714473.37,
+      "due_today": 2143.3,
+      "due_this_week": 17434.34,
+      "total_collected_for_month": 12725.13,
+      "not_collected_for_month": 716616.67,
+      "collection_percent": 109.05,
+      "total_overdue": 716616.67
+    },
+    {
+      "branch_id": 10,
+      "branch_name": "MUTARE",
+      "due_this_month": 28659.28,
+      "overdue_this_month": 492311.14,
+      "due_today": 4201.49,
+      "due_this_week": 43386.34,
+      "total_collected_for_month": 13328.49,
+      "not_collected_for_month": 496512.63,
+      "collection_percent": 46.51,
+      "total_overdue": 496512.63
+    },
+    {
+      "branch_id": 11,
+      "branch_name": "MARONDERA",
+      "due_this_month": 17373.42,
+      "overdue_this_month": 370419.92,
+      "due_today": 3160.81,
+      "due_this_week": 26338.12,
+      "total_collected_for_month": 18722.18,
+      "not_collected_for_month": 373580.73,
+      "collection_percent": 107.76,
+      "total_overdue": 373580.73
+    },
+    {
+      "branch_id": 12,
+      "branch_name": "BULAWAYO",
+      "due_this_month": 22348.87,
+      "overdue_this_month": 250082.52,
+      "due_today": 1906.5,
+      "due_this_week": 26899.37,
+      "total_collected_for_month": 23060.63,
+      "not_collected_for_month": 251989.02,
+      "collection_percent": 103.18,
+      "total_overdue": 251989.02
+    },
+    {
+      "branch_id": 13,
+      "branch_name": "CHINHOYI",
+      "due_this_month": 2887.6,
+      "overdue_this_month": 2180.87,
+      "due_today": 0,
+      "due_this_week": 7333.88,
+      "total_collected_for_month": 4969.96,
+      "not_collected_for_month": 2180.87,
+      "collection_percent": 172.11,
+      "total_overdue": 2180.87
+    },
+    {
+      "branch_id": 14,
+      "branch_name": "BORROWDALE",
+      "due_this_month": 12046,
+      "overdue_this_month": 58956.43,
+      "due_today": 0,
+      "due_this_week": 12046,
+      "total_collected_for_month": 11932.07,
+      "not_collected_for_month": 58956.43,
+      "collection_percent": 99.05,
+      "total_overdue": 58956.43
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "message": "",
+  "result": [
+    {
+      "branch_id": 2,
+      "branch_name": "HQ",
+      "previous_date_disbursement": 8541,
+      "cumulative_disbursement": 53343,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 1088249.17
+    },
+    {
+      "branch_id": 3,
+      "branch_name": "GWERU",
+      "previous_date_disbursement": 341,
+      "cumulative_disbursement": 12825,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 485832.54
+    },
+    {
+      "branch_id": 4,
+      "branch_name": "KWEKWE",
+      "previous_date_disbursement": 2794,
+      "cumulative_disbursement": 6656,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 336516.89
+    },
+    {
+      "branch_id": 5,
+      "branch_name": "MASVINGO",
+      "previous_date_disbursement": 5306,
+      "cumulative_disbursement": 15783,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 508026.22
+    },
+    {
+      "branch_id": 6,
+      "branch_name": "ZB LIFE TOWER",
+      "previous_date_disbursement": 918,
+      "cumulative_disbursement": 6890,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 420567.53
+    },
+    {
+      "branch_id": 7,
+      "branch_name": "CHITUNGWIZA",
+      "previous_date_disbursement": 1175,
+      "cumulative_disbursement": 9304,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 387850.32
+    },
+    {
+      "branch_id": 8,
+      "branch_name": "GOKWE",
+      "previous_date_disbursement": 5071,
+      "cumulative_disbursement": 11388,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 440524.77
+    },
+    {
+      "branch_id": 9,
+      "branch_name": "KOPJE",
+      "previous_date_disbursement": 2448,
+      "cumulative_disbursement": 4941,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 783027.1
+    },
+    {
+      "branch_id": 10,
+      "branch_name": "MUTARE",
+      "previous_date_disbursement": 1693,
+      "cumulative_disbursement": 6392,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 672354.86
+    },
+    {
+      "branch_id": 11,
+      "branch_name": "MARONDERA",
+      "previous_date_disbursement": 4668,
+      "cumulative_disbursement": 20466,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 584173.72
+    },
+    {
+      "branch_id": 12,
+      "branch_name": "BULAWAYO",
+      "previous_date_disbursement": 2914,
+      "cumulative_disbursement": 6580,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 580348.89
+    },
+    {
+      "branch_id": 13,
+      "branch_name": "CHINHOYI",
+      "previous_date_disbursement": 0,
+      "cumulative_disbursement": 3156,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 214658.65
+    },
+    {
+      "branch_id": 14,
+      "branch_name": "BORROWDALE",
+      "previous_date_disbursement": 0,
+      "cumulative_disbursement": 39900,
+      "budget": 0,
+      "surplus": 0,
+      "total_portfolio": 452897.77
+    }
+  ]
+}

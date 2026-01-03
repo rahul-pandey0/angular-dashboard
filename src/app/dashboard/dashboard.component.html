@@ -1,0 +1,163 @@
+<div class="dashboard-container">
+  <h1>Financial Dashboard</h1>
+  
+  <!-- Filters Section -->
+  <div class="filters-section">
+    <div class="filter-group">
+      <label for="branchSelect">Select Branch:</label>
+      <select id="branchSelect" [(ngModel)]="selectedBranch" (ngModelChange)="onBranchChange()" class="form-select">
+        <option [value]="null">All Branches</option>
+        <option *ngFor="let branch of branches" [value]="branch.id">{{branch.name}}</option>
+      </select>
+    </div>
+    
+    <div class="filter-group">
+      <label for="productSelect">Select Product:</label>
+      <select id="productSelect" [(ngModel)]="selectedProduct" (ngModelChange)="onProductChange()" class="form-select">
+        <option [value]="null">All Products</option>
+        <option *ngFor="let product of products" [value]="product.id">{{product.name}}</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Charts Grid -->
+  <div class="charts-grid">
+    
+    <!-- Collections Chart -->
+    <div class="chart-container">
+      <h3>Collections Overview</h3>
+      <div class="chart-wrapper">
+        <canvas baseChart
+                [data]="collectionChartData"
+                [options]="chartOptions"
+                type="bar"
+                (chartHover)="chartHovered($event)"
+                (chartClick)="chartClicked($event)">
+        </canvas>
+      </div>
+    </div>
+
+    <!-- Customer Demographics -->
+    <div class="chart-container">
+      <h3>Customer Demographics</h3>
+      <div class="chart-wrapper">
+        <canvas baseChart
+                [data]="customerChartData"
+                [options]="chartOptions"
+                type="bar"
+                (chartHover)="chartHovered($event)"
+                (chartClick)="chartClicked($event)">
+        </canvas>
+      </div>
+    </div>
+
+    <!-- Account Summary by Product -->
+    <div class="chart-container">
+      <h3>Account Balance by Product</h3>
+      <div class="chart-wrapper">
+        <canvas baseChart
+                [data]="accountChartData"
+                [options]="chartOptions"
+                type="pie"
+                (chartHover)="chartHovered($event)"
+                (chartClick)="chartClicked($event)">
+        </canvas>
+      </div>
+    </div>
+
+    <!-- Disbursement Distribution -->
+    <div class="chart-container">
+      <h3>Disbursement Distribution</h3>
+      <div class="chart-wrapper">
+        <canvas baseChart
+                [data]="disbursementChartData"
+                [options]="chartOptions"
+                type="doughnut"
+                (chartHover)="chartHovered($event)"
+                (chartClick)="chartClicked($event)">
+        </canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Summary Tables -->
+  <div class="tables-section">
+    
+    <!-- Collection Summary Table -->
+    <div class="table-container">
+      <h3>Collection Summary by Branch</h3>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Branch</th>
+            <th>Due This Month</th>
+            <th>Collected</th>
+            <th>Not Collected</th>
+            <th>Collection %</th>
+            <th>Total Overdue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let item of getFilteredCollectionData()">
+            <td>{{item.branch_name}}</td>
+            <td>{{item.due_this_month | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.total_collected_for_month | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.not_collected_for_month | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.collection_percent | number:'1.2-2'}}%</td>
+            <td>{{item.total_overdue | currency:'USD':'symbol':'1.2-2'}}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Account Summary Table -->
+    <div class="table-container">
+      <h3>Account Summary by Product</h3>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Product Class</th>
+            <th>Total Accounts</th>
+            <th>Current Balance</th>
+            <th>Total Debit</th>
+            <th>Total Repayment</th>
+            <th>Month End Balance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let item of getFilteredAccountData()">
+            <td>{{item.product_class}}</td>
+            <td>{{item.total_account | number}}</td>
+            <td>{{item.total_current_balance | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.total_debit | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.total_repayment | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.month_end_closing_balance | currency:'USD':'symbol':'1.2-2'}}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Disbursement Summary Table -->
+    <div class="table-container">
+      <h3>Disbursement Summary by Branch</h3>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Branch</th>
+            <th>Previous Date Disbursement</th>
+            <th>Cumulative Disbursement</th>
+            <th>Total Portfolio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let item of getFilteredDisbursementData()">
+            <td>{{item.branch_name}}</td>
+            <td>{{item.previous_date_disbursement | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.cumulative_disbursement | currency:'USD':'symbol':'1.2-2'}}</td>
+            <td>{{item.total_portfolio | currency:'USD':'symbol':'1.2-2'}}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
